@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aiden Hurst | Aerospace Engineering Portfolio</title>
+<meta name="description" content="Aerospace engineering portfolio of Aiden Hurst, Auburn University: propulsion testing, test hardware, controls, and aerodynamic analysis.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Aiden Hurst</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Aerospace Engineering · Auburn University · May 2028</p>
+      <h1>Propulsion testing, test hardware, and aerodynamic analysis.</h1>
+      <p class="lede">I'm an aerospace engineering junior who builds and runs rocket-engine test hardware in the Auburn Combustion Physics Lab. I'm looking for Summer 2027 internships.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/aiden-hurst" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="hero-img">
+      <img src="images/aircraft-top.jpg" alt="Cardstock micro-aircraft with propeller unit, top view">
+    </figure>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <h2 class="section-title">Projects</h2>
+  <div class="tiles">
+    <a class="tile" href="#rdre"><span class="tag">Research</span><h3>Rotating Detonation Rocket Engine Testing</h3><p>10 RDRE hot-fire tests on 1,000+ psi fluid-control panels</p></a>
+    <a class="tile" href="#aircraft"><span class="tag">Design &amp; Test</span><h3>Propeller-Driven Micro-Aircraft</h3><p>27.2% slower flight speed than the baseline aircraft</p></a>
+    <a class="tile" href="#levitation"><span class="tag">Controls</span><h3>Electromagnetic Levitation Control</h3><p>PID and state-feedback control of an unstable plant</p></a>
+    <a class="tile" href="#x57"><span class="tag">Research</span><h3>NASA X-57 Maxwell Modeling</h3><p>OpenVSP and FlightStream within 20% of NASA data</p></a>
+    <a class="tile" href="#valve"><span class="tag">Design &amp; Test</span><h3>Pressure Relief Valve</h3><p>3D-printed valve that relieved at its 30 psi target</p></a>
+    <a class="tile" href="#labs"><span class="tag">Lab</span><h3>Wind Tunnel &amp; Instrumentation Labs</h3><p>Force-balance, calibration, and Schlieren testing</p></a>
+  </div>
+</section>
+
+<article id="rdre" class="project wrap">
+  <p class="meta">Auburn Combustion Physics Lab · Undergraduate Research Assistant · Aug 2026 – Present</p>
+  <h2>Rotating Detonation Rocket Engine Testing</h2>
+  <p class="result"><strong>Result:</strong> Operated 10 rotating detonation rocket engine (RDRE) hot-fire tests.</p>
+  <ul>
+    <li><strong>System:</strong> Two high-pressure (1,000+ psi) fluid-control panels feed the main engine; each panel carries 20+ valves, pressure transducers, and flow components.</li>
+    <li><strong>My role:</strong> Assembled and reconfigured both panels, reworked valve placement and plumbing as test requirements changed, and integrated instrumentation and sensors into the propulsion hardware.</li>
+    <li><strong>Test operations:</strong> Carried out test procedures using the system P&amp;ID and the LabVIEW-based control system under lab safety protocols, monitoring engine performance and data acquisition in real time.</li>
+    <li><strong>Collaboration:</strong> Troubleshot hardware with graduate researchers and faculty between tests.</li>
+  </ul>
+</article>
+
+<article id="aircraft" class="project wrap">
+  <p class="meta">AERO 3110 · Group 5, team of 4 · Aug – Nov 2026</p>
+  <h2>Propeller-Driven Micro-Aircraft Design</h2>
+  <p class="result"><strong>Result:</strong> The final design flew the prescribed 10.5 ft (3.2 m) at 2.667 m/s, a 27.2% reduction from the baseline aircraft and 12.3% below the model's 3.04 m/s prediction.</p>
+  <p><strong>Problem:</strong> Achieve the lowest repeatable powered flight speed while keeping controlled flight over a fixed distance, using a cardstock airframe and the POWERUP 2.0 propeller unit.</p>
+  <p><strong>Approach:</strong></p>
+  <ul>
+    <li>Used Buckingham Pi analysis to show minimum speed depends on aspect ratio, and hypothesized that higher aspect ratio would lower it by reducing induced drag.</li>
+    <li>Modeled the propeller as an ideal actuator disk; measured static thrust of 0.0589 N on a gram scale over five trials, giving 4.84 m/s induced velocity and 0.285 W ideal induced power.</li>
+    <li>Built an Excel steady-flight model (lift, drag, wing loading, required thrust) to predict speed for each configuration.</li>
+    <li>Built five wings with constant area (59.9 in²) and aspect ratios from 5.7 to 8.5, then flew each five times.</li>
+  </ul>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Wing</th><th>Aspect ratio</th><th>Mean speed (m/s)</th><th>Reynolds number</th><th>Success rate</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>5.72</td><td>3.66</td><td>19,439</td><td>100%</td></tr>
+      <tr><td>2</td><td>6.35</td><td>3.81</td><td>19,179</td><td>80%</td></tr>
+      <tr><td>3</td><td>7.02</td><td>2.95</td><td>14,113</td><td>100%</td></tr>
+      <tr><td>4</td><td>7.72</td><td>—</td><td>—</td><td>0%</td></tr>
+      <tr><td>5</td><td>8.46</td><td>3.37</td><td>14,716</td><td>100%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>What I learned:</strong> Aspect ratio alone did not predict speed. At Reynolds numbers of 14,000–19,000, viscous effects, wing flexibility, and launch conditions mattered as much as classical finite-wing theory.</p>
+  <div class="gallery">
+    <figure><img src="images/aircraft-top.jpg" alt="Final micro-aircraft, top view" loading="lazy"><figcaption>Final aircraft, top view</figcaption></figure>
+    <figure><img src="images/aircraft-underside.jpg" alt="Final micro-aircraft, underside" loading="lazy"><figcaption>Underside: wooden boom and propeller mount</figcaption></figure>
+  </div>
+</article>
+
+<article id="levitation" class="project wrap">
+  <p class="meta">AERO 3220 Aerospace System Dynamics and Controls · Individual project · Nov 2026</p>
+  <h2>Electromagnetic Levitation Control</h2>
+  <p class="result"><strong>Result:</strong> Stabilized an open-loop-unstable levitation system three ways in MATLAB/Simulink; full-state feedback settled in 0.801 s with zero overshoot.</p>
+  <p><strong>Problem:</strong> Hold a 1 kg steel ball at a 0.50 m gap below an electromagnet, starting from 0.55 m. The magnetic force (ki²/y) is nonlinear in both gap and current, and the uncontrolled equilibrium is unstable.</p>
+  <p><strong>Approach:</strong></p>
+  <ul>
+    <li>Derived the nonlinear model and solved the equilibrium point: 2.2147 A coil current and 2.2147 V at the 0.50 m gap.</li>
+    <li>Linearized about equilibrium and confirmed one positive real open-loop pole, so feedback is required.</li>
+    <li>Built three Simulink controllers and simulated each for 2.5 s.</li>
+  </ul>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Controller</th><th>Model</th><th>Overshoot</th><th>Settling time</th></tr></thead>
+    <tbody>
+      <tr><td>Manual PID (hand-tuned)</td><td>Nonlinear</td><td>17.72%</td><td>1.368 s</td></tr>
+      <tr><td>Simulink PID Tuner</td><td>Nonlinear</td><td>17.47%</td><td>1.528 s</td></tr>
+      <tr><td>Full-state feedback (poles −8, −10, −12 s⁻¹)</td><td>Linearized</td><td>0%</td><td>0.801 s</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <figure class="figure"><img src="images/levitation-gap-response.png" alt="Simulink ball-gap response from 0.55 m to the 0.50 m target for manual PID, PID Tuner, and full-state feedback" loading="lazy"><figcaption>Simulink gap response from 0.55 m to the 0.50 m target for all three controllers</figcaption></figure>
+  <p><strong>What I learned:</strong> Increasing derivative gain from 1.500 to 1.976 V·s/m cut manual-PID overshoot from 28.9% to 17.7%. The state-feedback result is on the linearized model, so it is not a direct head-to-head comparison with the PIDs on the nonlinear plant.</p>
+</article>
+
+<article id="x57" class="project wrap">
+  <p class="meta">Auburn Simulation Lab · Undergraduate Research Assistant · May – Sep 2026</p>
+  <h2>NASA X-57 Maxwell Aerodynamic Modeling</h2>
+  <p class="result"><strong>Result:</strong> Built a parameterized OpenVSP model of NASA's X-57 Maxwell and simulated it in Altair FlightStream; results came within 20% of NASA's published values.</p>
+  <ul>
+    <li><strong>Geometry:</strong> Created and parameterized the X-57 geometry in OpenVSP so wing, nacelle, and propeller parameters could be adjusted for analysis.</li>
+    <li><strong>Analysis:</strong> Ran FlightStream simulations to study lift, drag, and propeller-wing interaction on the distributed-propulsion wing.</li>
+  </ul>
+</article>
+
+<article id="valve" class="project wrap">
+  <p class="meta">Engineering project · Dec 2025</p>
+  <h2>Pressure Relief Valve</h2>
+  <p class="result"><strong>Result:</strong> Designed a relief valve to crack at 30 psi, then 3D-printed and pressure-tested the prototype; it sealed without leaking and opened at its 30 psi design pressure.</p>
+  <ul>
+    <li><strong>Design:</strong> Modeled the valve body and internal components in SolidWorks.</li>
+    <li><strong>Build:</strong> Fabricated the prototype parts by 3D printing and integrated O-ring seals to prevent leakage.</li>
+    <li><strong>Test:</strong> Pressure-tested the prototype to confirm the seals held and the valve relieved at the 30 psi target.</li>
+  </ul>
+</article>
+
+<article id="labs" class="project wrap">
+  <p class="meta">AERO 3130 Aerospace Laboratory · Fall 2026</p>
+  <h2>Wind Tunnel and Instrumentation Labs</h2>
+  <p>Hands-on lab work in wind-tunnel testing, instrumentation calibration, and data reduction.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Lab</th><th>What I did</th><th>Key result</th></tr></thead>
+    <tbody>
+      <tr><td>Pressure transducer calibration</td><td>Calibrated a transducer under increasing and decreasing pressure; linear regression with 95% prediction intervals</td><td>Slopes of 50.20 and 49.87 Pa/V differed by 0.66%, so hysteresis was minor</td></tr>
+      <tr><td>High-wing vs. low-wing aircraft</td><td>Measured lift, drag, and moment coefficients through stall with the VDAS force balance</td><td>High wing reached C<sub>L,max</sub> 1.32 and stalled near 12.1°, vs. C<sub>L,max</sub> 1.02 and about 10° for the low wing</td></tr>
+      <tr><td>Drag of 3D bodies</td><td>Measured drag on five bodies at 15–30 m/s, corrected for support drag, and computed C<sub>D</sub> vs. Reynolds number</td><td>Streamlined body C<sub>D</sub> 0.14–0.19 vs. flat plate 1.27–1.46; the dimpled sphere beat the plain sphere across the speed range</td></tr>
+      <tr><td>Schlieren imaging (supersonic tunnel)</td><td>Estimated test-section Mach three ways: oblique-shock angle from Schlieren video, nozzle area ratio, and wall pressure taps</td><td>Shock-angle estimate M ≈ 1.36 agreed with pressure taps (M ≈ 1.39) within 1.8%; ideal nozzle theory overpredicted at 1.90</td></tr>
+    </tbody>
+  </table>
+  </div>
+</article>
+
+<section id="about" class="wrap about">
+  <h2 class="section-title">About</h2>
+  <div class="about-grid">
+    <div>
+      <p>I'm an aerospace engineering junior at Auburn University, graduating in May 2028. I work as an undergraduate research assistant in the Auburn Combustion Physics Lab, where I build and run test hardware for a rotating detonation rocket engine. Before that, I modeled NASA's X-57 Maxwell in the Auburn Simulation Lab.</p>
+      <p>I like work that moves from analysis to hardware and back: modeling a system, building it, testing it, and finding out where the model was wrong.</p>
+    </div>
+    <dl class="skills">
+      <dt>Propulsion &amp; test</dt><dd>RDRE combustion testing, instrumentation and sensors, flow-control hardware, LabVIEW</dd>
+      <dt>Analysis &amp; modeling</dt><dd>MATLAB, Simulink, Altair FlightStream, OpenVSP, Excel</dd>
+      <dt>Design &amp; prototyping</dt><dd>SolidWorks, AutoCAD, 3D printing, pressure testing</dd>
+      <dt>Education</dt><dd>B.S. Aerospace Engineering, Auburn University, expected May 2028</dd>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap footer-inner">
+    <p><strong>Aiden Hurst</strong> · Auburn, AL</p>
+    <p><a href="mailto:aiden.hurst@yahoo.com">aiden.hurst@yahoo.com</a> · <a href="https://www.linkedin.com/in/aiden-hurst" target="_blank" rel="noopener">LinkedIn</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
