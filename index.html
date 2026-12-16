@@ -89,8 +89,8 @@
   </div>
   <p><strong>What I learned:</strong> Aspect ratio alone did not predict speed. At Reynolds numbers of 14,000–19,000, viscous effects, wing flexibility, and launch conditions mattered as much as classical finite-wing theory.</p>
   <div class="gallery">
-    <figure><img src="images/aircraft-top.jpg" alt="Final micro-aircraft, top view" loading="lazy"><figcaption>Final aircraft, top view</figcaption></figure>
-    <figure><img src="images/aircraft-underside.jpg" alt="Final micro-aircraft, underside" loading="lazy"><figcaption>Underside: wooden boom and propeller mount</figcaption></figure>
+    <figure><img src="images/aircraft-top.jpg" alt="Final micro-aircraft, top view" loading="lazy"><figcaption>Final aircraft, top view: wooden boom and propeller mount</figcaption></figure>
+    <figure><img src="images/aircraft-underside.jpg" alt="Final micro-aircraft, underside" loading="lazy"><figcaption>Underside</figcaption></figure>
   </div>
 </article>
 
@@ -99,6 +99,7 @@
   <h2>Electromagnetic Levitation Control</h2>
   <p class="result"><strong>Result:</strong> Stabilized an open-loop-unstable levitation system three ways in MATLAB/Simulink; full-state feedback settled in 0.801 s with zero overshoot.</p>
   <p><strong>Problem:</strong> Hold a 1 kg steel ball at a 0.50 m gap below an electromagnet, starting from 0.55 m. The magnetic force (ki²/y) is nonlinear in both gap and current, and the uncontrolled equilibrium is unstable.</p>
+  <figure class="figure diagram"><img src="images/levitation-diagram.png" alt="Diagram of the electromagnetic levitation system: electromagnet with coil resistance R and inductance L driven by voltage v, holding a steel ball of mass M at gap y" loading="lazy"><figcaption>System diagram: coil voltage v drives current i through R and L; the magnet pulls up with force ki²/y against gravity Mg (from the AERO 3220 assignment)</figcaption></figure>
   <p><strong>Approach:</strong></p>
   <ul>
     <li>Derived the nonlinear model and solved the equilibrium point: 2.2147 A coil current and 2.2147 V at the 0.50 m gap.</li>

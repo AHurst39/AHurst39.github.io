@@ -102,3 +102,6 @@ footer p { margin: 0; }
   .nav nav a { margin-left: 14px; }
   body { font-size: 16px; }
 }
+
+.figure.diagram { max-width: 420px; }
+.figure.diagram img { border: none; }
