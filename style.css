@@ -105,3 +105,9 @@ footer p { margin: 0; }
 
 .figure.diagram { max-width: 420px; }
 .figure.diagram img { border: none; }
+
+.tile.featured { grid-column: 1 / -1; background: var(--ink); color: #fff; border-color: var(--ink); padding: 28px; }
+.tile.featured h3 { font-size: 22px; }
+.tile.featured p { color: #d9dde3; font-size: 16px; max-width: 720px; }
+.tile.featured .tag { color: #9ec1f0; }
+.badge { display: inline-block; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: #fff; background: var(--accent); padding: 4px 10px; border-radius: 4px; margin: 0 0 12px; }
